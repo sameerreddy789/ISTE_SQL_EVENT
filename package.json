@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:game": "node sql-escape-room/server/server.js",
     "build": "vite build",
+    "start": "node sql-escape-room/server/server.js",
     "preview": "vite preview"
   },
   "devDependencies": {

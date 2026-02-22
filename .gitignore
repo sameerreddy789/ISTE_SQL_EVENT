@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Leaderboard data
+sql-escape-room/leaderboard.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

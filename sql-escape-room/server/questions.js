@@ -5,7 +5,6 @@ const questions = [
         title: "Station: PERIMETER GATE",
         gatekeeperMessage: "PUZZLE: Find the access code of the user with role = 'Gatekeeper'.",
         hint: "Table: users(id, name, role, access_code). Use WHERE role='Gatekeeper'.",
-        unlockCode: "7342", // Code to verify
         tables: {
             users: {
                 columns: ["id", "name", "role", "access_code"],
@@ -25,7 +24,6 @@ const questions = [
         title: "Station: NETWORK LOGS",
         gatekeeperMessage: "PUZZLE: Find who attempted a login at a suspicious timestamp like '2025-01-15%'.",
         hint: "Table: logs(user, action, timestamp). Use LIKE '2025-01-15%'.",
-        unlockCode: "8192",
         tables: {
             logs: {
                 columns: ["user", "action", "timestamp"],
@@ -45,7 +43,6 @@ const questions = [
         title: "Station: HR ARCHIVES",
         gatekeeperMessage: "PUZZLE: Find the floor number where the criminal ('Hacker_X') works.",
         hint: "Tables: employees(id, name, dept_id), departments(dept_id, dept_name, floor). JOIN them.",
-        unlockCode: "5513",
         tables: {
             employees: {
                 columns: ["id", "name", "dept_id"],
@@ -72,7 +69,6 @@ const questions = [
         title: "Station: TRANSACTION CORE",
         gatekeeperMessage: "PUZZLE: Find which user spent the highest total amount.",
         hint: "Table: transactions(id, user, amount). Use SUM(amount), GROUP BY, ORDER BY DESC, LIMIT 1.",
-        unlockCode: "9942",
         tables: {
             transactions: {
                 columns: ["id", "user", "amount"],
@@ -94,7 +90,6 @@ const questions = [
         title: "Station: KERNEL",
         gatekeeperMessage: "PUZZLE: Find the ID of the only user whose access level is higher than the average level.",
         hint: "Table: access(id, level). Use subquery: level > (SELECT AVG(level)...).",
-        unlockCode: "1024",
         tables: {
             access: {
                 columns: ["id", "level"],
